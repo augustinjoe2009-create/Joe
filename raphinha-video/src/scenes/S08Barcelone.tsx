@@ -15,7 +15,7 @@ const CROWD = ['#1f4fb0', '#a3163f', '#f2b632', '#1f4fb0', '#a3163f', '#ffffff']
 const BOARDS = ['#a3163f', '#1f4fb0', '#f2b632'];
 const contact = X0 - kickBallX(D) * S;
 
-const camA = (f: number): Cam => ({x: kf(f, [4, 26, 46, 62], [0, 90, 90, -20]), y: kf(f, [4, 26, 46, 62, HIT], [0, -190, -190, 0, 30]), z: kf(f, [4, 26, 46, 62, HIT, B], [1, 1.42, 1.42, 1, 1.1, 1.16])});
+const camA = (f: number): Cam => ({x: kf(f, [4, 26, 46, 62], [0, 60, 60, -20]), y: kf(f, [4, 26, 46, 62, HIT], [0, 30, 30, 0, 30]), z: kf(f, [4, 26, 46, 62, HIT, B], [1, 1.14, 1.14, 1, 1.1, 1.16])});
 /** temps de frappe étiré : ralenti autour de l'impact */
 const tk = (f: number) => kl(f, [58, 72, HIT, B + 2], [-15, -7, 0, 5]);
 const xR = (f: number) => kf(f, [48, 66], [X0 + 150, X0]);

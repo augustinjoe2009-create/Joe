@@ -26,7 +26,7 @@ export const Plane: React.FC<{x: number; y: number; s: number; r?: number; f: nu
   </g>
 );
 
-const zoomIn = (f: number): Cam => ({x: 0, y: kf(f, [58, CUT + 4], [0, -570]), z: kf(f, [0, 58, CUT + 6], [1, 1.05, 3])});
+const zoomIn = (f: number): Cam => ({x: 0, y: kf(f, [58, CUT + 4], [0, -30]), z: kf(f, [0, 58, CUT + 6], [1, 1.03, 1.08])});
 /** le ballon : au sol pendant l'étreinte, puis il s'envole et suit l'avion de nuage en nuage */
 const screen = (f: number) => {
   const r = kl(f, [58, CUT], [52.5, 56]);
