@@ -11,3 +11,9 @@ Organisation :
 - `src/components/Person.tsx`, `Head.tsx`, `src/poses.ts` : corps articulé et mouvements
 - `src/scenes/` : un composant par scène
 - `src/Video.tsx` : montage et transitions par le ballon
+
+## Voix off
+
+- `out/raphinha.mp4` : version muette ; `out/raphinha-voix-off.mp4` : version avec voix ; `out/voix-off.wav` : voix seule
+- `voix/texte.json` : texte (noms propres écrits phonétiquement) et minutage ; `voix/generer.py` et `voix/mixer.py` : scripts utilisés avec `piper-tts`
+- Voix de synthèse : Piper `fr_FR-siwis-medium`, d'après le corpus SIWIS (Université d'Édimbourg, https://datashare.is.ed.ac.uk/handle/10283/2353), licence CC-BY 4.0 : créditer la source en cas de publication

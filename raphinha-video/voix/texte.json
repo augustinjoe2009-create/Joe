@@ -1,0 +1,93 @@
+[
+ {
+  "t": 0.3,
+  "max": 6.0,
+  "say": "Porto Alègre, Brésil. Dans les ruelles de Restinnga, un petit garçon jongle avec son rêve.",
+  "len": 0.95,
+  "gap": 0.18
+ },
+ {
+  "t": 6.4,
+  "max": 12.0,
+  "say": "Le soir, la famille partage une seule chambre. Le père joue de la guitare. L'enfant s'endort.",
+  "len": 1.0,
+  "gap": 0.25
+ },
+ {
+  "t": 12.4,
+  "max": 15.9,
+  "say": "Puis viennent les refus. La pluie, le doute.",
+  "len": 0.96,
+  "gap": 0.22
+ },
+ {
+  "t": 16.0,
+  "max": 18.2,
+  "say": "Mais il relève la tête, et repart.",
+  "len": 0.92,
+  "gap": 0.18
+ },
+ {
+  "t": 18.5,
+  "max": 24.0,
+  "say": "Au Brésil, on commence à le remarquer. Un dribble, puis deux. Quelqu'un a tout vu.",
+  "len": 0.96,
+  "gap": 0.22
+ },
+ {
+  "t": 24.5,
+  "max": 30.0,
+  "say": "Alors il serre les siens dans ses bras, et traverse l'océan. Direction l'Europe.",
+  "len": 0.96,
+  "gap": 0.22
+ },
+ {
+  "t": 30.4,
+  "max": 37.0,
+  "say": "Guimaraïnche. Lisbonne. Rennes. Les maillots changent. Lui, il court toujours.",
+  "len": 1.0,
+  "gap": 0.25
+ },
+ {
+  "t": 37.4,
+  "max": 43.0,
+  "say": "En Anglleu-terre, sous la pluie, son pied gauche parle. Et tout un stade explose.",
+  "len": 1.0,
+  "gap": 0.25
+ },
+ {
+  "t": 43.4,
+  "max": 45.7,
+  "say": "Puis Barcelone. Un coup franc.",
+  "len": 1.05,
+  "gap": 0.22
+ },
+ {
+  "t": 45.8,
+  "max": 48.0,
+  "say": "Le temps se suspend.",
+  "len": 1.15,
+  "gap": 0.22
+ },
+ {
+  "t": 48.1,
+  "max": 50.0,
+  "say": "Et c'est le but !",
+  "len": 1.0,
+  "gap": 0.22
+ },
+ {
+  "t": 50.3,
+  "max": 55.0,
+  "say": "Brassard au bras, il soulève le trophée. L'enfant de Restinnga est devenu capitaine.",
+  "len": 0.96,
+  "gap": 0.22
+ },
+ {
+  "t": 55.2,
+  "max": 59.4,
+  "say": "Mais il n'a rien oublié. Rafine-ia. Un ballon, un rêve, à transmettre.",
+  "len": 0.95,
+  "gap": 0.16
+ }
+]
